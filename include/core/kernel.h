@@ -4,11 +4,11 @@
 #include <string>
 
 struct Kernel {
-    int width;
-    int height;
+    int width = 0;
+    int height = 0;
     std::vector<std::vector<float>> data;
 };
 
 Kernel load_kernel(const std::string& kernel_name);
 Kernel make_kernel(int width, int height);
-Image apply_kernel(const Image& img, const Kernel& k, const int flag, int maxVal);
+Image apply_kernel(const Image& img, const Kernel& k, int flag, int maxVal = -1);

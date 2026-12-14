@@ -10,8 +10,7 @@ Image processor in C++ that applies convolutional filters (kernels) to files in 
 - Support multiple images and kernels in memory simultaneously.
 
 ## Compilation and Execution
-```Shell
-bash
+```bash
 make # Compile the project
 ./processor # Start the interactive interface. Try "help" to begin
 ```
